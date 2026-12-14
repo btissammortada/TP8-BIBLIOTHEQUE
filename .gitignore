@@ -1,0 +1,25 @@
+# Fichiers secrets
+.env
+.env.*
+!*.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Laravel
+backend/vendor/
+backend/storage/logs/
+backend/bootstrap/cache/*.php
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+.DS_Store
+*.log
