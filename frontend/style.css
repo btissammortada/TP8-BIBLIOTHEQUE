@@ -1,0 +1,22 @@
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #243b64;
+    font-weight: bold;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+table {
+    vertical-align: middle;
+}
+
+th, td {
+    text-align: center;
+}
